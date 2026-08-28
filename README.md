@@ -1,6 +1,6 @@
 # Firm AI Use Policy Package
 
-Materials page for the model firm AI use policy package (research assistance to Suzanne Babb's firm).
+Materials page for the model firm AI use policy package: a model policy, court disclosure kit, and companion documents for California law firms to adapt.
 
 **Intended live page:** https://johnakelly-yahoo-com.github.io/e1066-firm-ai-policy-2026/
 
